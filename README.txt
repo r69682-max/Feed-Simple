@@ -8,7 +8,7 @@
 
 注意：
 - 資料存在 iPhone 該 App 內（與 Safari 分開），刪除 App 或清除網站資料會遺失，請定期用「儲存為 CSV」備份。
-- 「儲存為 CSV」在 iPhone 會下載到「檔案」App 的下載項目；iOS 不支援網頁自選資料夾。
+- 「儲存為 CSV」在 iPhone 會開啟分享選單，選「儲存到檔案」即可自選資料夾與檔名。
 
 若要上架 App Store 或製作 .ipa：需要 Mac + Xcode + Apple Developer 帳號（年費 99 美元）。
 可用 Capacitor 包裝本資料夾：
